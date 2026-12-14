@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Oleksandr Klishch, software engineer from Ternopil, Ukraine">
+  <img src="assets/header.svg" width="100%" alt="Oleksandr Klishch, software engineer and AI developer from Ternopil, Ukraine">
 </p>
 
 <p align="center">
@@ -13,6 +13,7 @@
 - 💼 **Junior Angular Developer** at Magnise (Fintatech) since October 2025: complex UI for a trading platform, RxJS data streams, performance.
 - 🎓 **Computer Science** student at Ternopil Ivan Puluj National Technical University.
 - 🌱 Growing beyond the frontend: backend, architecture, DevOps and algorithms.
+- 🤖 **AI developer:** I build apps on top of LLM APIs and develop with AI agents such as Claude Code, GitHub Copilot and OpenCode.
 
 ### 🚀 Featured projects
 
@@ -31,5 +32,5 @@
 ### 🛠️ Toolbox
 
 <p align="center">
-  <img src="assets/stack.svg" width="100%" alt="Frontend: TypeScript, Angular, RxJS, Vue, SCSS. Backend: Node.js, GraphQL, Python, FastAPI, C#/.NET. Also: Kotlin, C++, Git, Docker, SQL.">
+  <img src="assets/stack.svg" width="100%" alt="Frontend: TypeScript, Angular, RxJS, Vue, SCSS. Backend: Node.js, GraphQL, Python, FastAPI, C#/.NET. Also: Kotlin, C++, Git, Docker, SQL. AI: LLM APIs, Gemini, Claude Code, AI agents, GitHub Copilot, OpenCode, Freebuff.">
 </p>
