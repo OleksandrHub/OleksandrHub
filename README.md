@@ -8,14 +8,22 @@
   <a href="mailto:sasha.klishch1@gmail.com">sasha.klishch1@gmail.com</a>
 </p>
 
-### 🧭 About
+### <img src="assets/icon-about.svg" width="22" align="top" alt=""> About
 
-- 💼 **Junior Angular Developer** at Magnise (Fintatech) since October 2025: complex UI for a trading platform, RxJS data streams, performance.
-- 🎓 **Computer Science** student at Ternopil Ivan Puluj National Technical University.
-- 🌱 Growing beyond the frontend: backend, architecture, DevOps and algorithms.
-- 🤖 **AI developer:** I build apps on top of LLM APIs and develop with AI agents such as Claude Code, GitHub Copilot and OpenCode.
+- <img src="assets/icon-work.svg" width="16" align="center" alt=""> **Junior Angular Developer** at Magnise (Fintatech) since October 2025: complex UI for a trading platform, RxJS data streams, performance.
+- <img src="assets/icon-study.svg" width="16" align="center" alt=""> **Computer Science** student at Ternopil Ivan Puluj National Technical University.
+- <img src="assets/icon-interest.svg" width="16" align="center" alt=""> Interested beyond the frontend: backend, architecture, DevOps and algorithms.
+- <img src="assets/icon-ai.svg" width="16" align="center" alt=""> **AI developer:** I build apps on top of LLM APIs and develop with AI agents such as Claude Code, GitHub Copilot and OpenCode.
 
-### 🚀 Featured projects
+### <img src="assets/icon-loop.svg" width="22" align="top" alt=""> How I use AI
+
+<p align="center">
+  <img src="assets/ai-workflow.svg" width="100%" alt="My loop with AI agents: brief, analyze and plan, break down, verify and test, fix, agent self-review, log the work.">
+</p>
+
+I give the agent instructions, analyze the task, make a plan and split it into steps. Then I check and test the result myself and we fix it. After that the agent reviews its own work for mistakes, and we write down what we did.
+
+### <img src="assets/icon-projects.svg" width="22" align="top" alt=""> Featured projects
 
 <p align="center">
 <a href="https://github.com/OleksandrHub/magy"><img src="assets/magy.svg" width="49%" alt="MaGY: Local-first task tracker and productivity manager with time budgeting."></a>
@@ -29,7 +37,11 @@
 <br>
 </p>
 
-### 🛠️ Toolbox
+<p align="center">
+  Live demo: <a href="https://oleksandrhub.github.io/tntu-elective-courses/">TNTU Electives ↗</a>
+</p>
+
+### <img src="assets/icon-tools.svg" width="22" align="top" alt=""> Toolbox
 
 <p align="center">
   <img src="assets/stack.svg" width="100%" alt="Frontend: TypeScript, Angular, RxJS, Vue, SCSS. Backend: Node.js, GraphQL, Python, FastAPI, C#/.NET. Also: Kotlin, C++, Git, Docker, SQL. AI: LLM APIs, Gemini, Claude Code, AI agents, GitHub Copilot, OpenCode, Freebuff.">
