@@ -10,10 +10,10 @@
 
 ### <img src="assets/icon-about.svg" width="22" align="top" alt=""> About
 
-- <img src="assets/icon-work.svg" width="16" align="center" alt=""> **Junior Angular Developer** at Magnise (Fintatech) since October 2025: complex UI for a trading platform, RxJS data streams, performance.
-- <img src="assets/icon-study.svg" width="16" align="center" alt=""> **Computer Science** student at Ternopil Ivan Puluj National Technical University.
-- <img src="assets/icon-interest.svg" width="16" align="center" alt=""> Interested beyond the frontend: backend, architecture, DevOps and algorithms.
-- <img src="assets/icon-ai.svg" width="16" align="center" alt=""> **AI developer:** I build apps on top of LLM APIs and develop with AI agents such as Claude Code, GitHub Copilot and OpenCode.
+<img src="assets/icon-work.svg" width="16" align="center" alt=""> **Junior Angular Developer** at Magnise (Fintatech) since October 2025: complex UI for a trading platform, RxJS data streams, performance.<br>
+<img src="assets/icon-study.svg" width="16" align="center" alt=""> **Computer Science** student at Ternopil Ivan Puluj National Technical University.<br>
+<img src="assets/icon-interest.svg" width="16" align="center" alt=""> Interested beyond the frontend: backend, architecture, DevOps and algorithms.<br>
+<img src="assets/icon-ai.svg" width="16" align="center" alt=""> **AI developer:** I build apps on top of LLM APIs and develop with AI agents such as Claude Code, GitHub Copilot and OpenCode.<br>
 
 ### <img src="assets/icon-loop.svg" width="22" align="top" alt=""> How I use AI
 
