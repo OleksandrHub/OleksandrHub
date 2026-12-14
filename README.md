@@ -10,10 +10,9 @@
 
 ### <img src="assets/icon-about.svg" width="22" align="top" alt=""> About
 
-<img src="assets/icon-work.svg" width="16" align="center" alt=""> **Junior Angular Developer** at Magnise (Fintatech) since October 2025: complex UI for a trading platform, RxJS data streams, performance.<br>
-<img src="assets/icon-study.svg" width="16" align="center" alt=""> **Computer Science** student at Ternopil Ivan Puluj National Technical University.<br>
-<img src="assets/icon-interest.svg" width="16" align="center" alt=""> Interested beyond the frontend: backend, architecture, DevOps and algorithms.<br>
-<img src="assets/icon-ai.svg" width="16" align="center" alt=""> **AI developer:** I build apps on top of LLM APIs and develop with AI agents such as Claude Code, GitHub Copilot and OpenCode.<br>
+<p align="center">
+  <img src="assets/about.svg" width="100%" alt="Junior Angular Developer: at Magnise (Fintatech) since October 2025. Complex UI for a trading platform, RxJS data streams, performance. Computer Science: student at Ternopil Ivan Puluj National Technical University. Beyond the frontend: Interested in backend, architecture, DevOps and algorithms. AI developer: I build apps on top of LLM APIs and develop with AI agents:. Claude Code, GitHub Copilot, OpenCode.">
+</p>
 
 ### <img src="assets/icon-loop.svg" width="22" align="top" alt=""> How I use AI
 
